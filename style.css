@@ -1,0 +1,111 @@
+/* กำหนดสีหลักของ Portfolio ตรงนี้ (baby blue) */
+:root {
+  --portfolio-accent: #89cff0;
+  --portfolio-accent-soft: rgba(137, 207, 240, 0.16);
+  --portfolio-accent-border: rgba(137, 207, 240, 0.55);
+  --portfolio-accent-ink: #0f3047;
+}
+
+/* ปรับค่าช่วยเสริมให้เหมาะกับโหมดมืด */
+[data-bs-theme="dark"] {
+  --portfolio-accent-soft: rgba(137, 207, 240, 0.18);
+  --portfolio-accent-border: rgba(137, 207, 240, 0.45);
+  --portfolio-accent-ink: #081c2b;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  /* ฟอนต์ที่อ่านภาษาไทยและอังกฤษได้ชัดเจนบนทุกอุปกรณ์ */
+  font-family: system-ui, -apple-system, "Segoe UI", "Noto Sans Thai", "Tahoma", sans-serif;
+  line-height: 1.7;
+}
+
+section {
+  scroll-margin-top: 4.5rem;
+}
+
+.portfolio-navbar {
+  border-top: 3px solid var(--portfolio-accent);
+}
+
+.brand-dot {
+  display: inline-block;
+  width: 0.45rem;
+  height: 0.45rem;
+  margin: 0 0.2rem;
+  border-radius: 50%;
+  background-color: var(--portfolio-accent);
+  vertical-align: middle;
+}
+
+.hero-section {
+  background: linear-gradient(180deg, var(--portfolio-accent-soft) 0%, transparent 100%);
+}
+
+.hero-card {
+  border-top: 4px solid var(--portfolio-accent) !important;
+  box-shadow: 0 0.5rem 1.5rem rgba(15, 48, 71, 0.04);
+}
+
+.hero-eyebrow {
+  display: inline-block;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  background-color: var(--portfolio-accent-soft);
+  border: 1px solid var(--portfolio-accent-border);
+  letter-spacing: 0.04em;
+}
+
+.section-accent-bar {
+  width: 3.25rem;
+  height: 4px;
+  border-radius: 999px;
+  background-color: var(--portfolio-accent);
+}
+
+.accent-top-card {
+  border-top: 3px solid var(--portfolio-accent) !important;
+}
+
+.minimal-card,
+.accent-top-card,
+.contact-card {
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.minimal-card:hover,
+.accent-top-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--portfolio-accent) !important;
+}
+
+.interest-badge {
+  background-color: var(--portfolio-accent-soft);
+  color: var(--bs-body-color);
+  border: 1px solid var(--portfolio-accent-border);
+  font-weight: 500;
+  padding: 0.45em 0.8em;
+  border-radius: 999px;
+}
+
+.btn-accent {
+  background-color: var(--portfolio-accent);
+  border-color: var(--portfolio-accent);
+  color: var(--portfolio-accent-ink);
+  font-weight: 600;
+}
+
+.btn-accent:hover,
+.btn-accent:focus-visible {
+  background-color: var(--portfolio-accent);
+  border-color: var(--portfolio-accent);
+  color: var(--portfolio-accent-ink);
+  filter: brightness(0.94);
+}
+
+.contact-card {
+  border-bottom: 4px solid var(--portfolio-accent) !important;
+}

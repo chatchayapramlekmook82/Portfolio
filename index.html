@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="th" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- แก้ไขชื่อแท็บเบราว์เซอร์ตรงนี้ -->
+  <title>Mook, Chatchaya Pramlek | Portfolio</title>
+
+  <!-- Bootstrap 5.3.8 CSS (CDN) -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+    crossorigin="anonymous"
+  >
+  <!-- ไฟล์ CSS ของโครงการ (relative path) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-body text-body">
+
+  <!-- ส่วนหัวและแถบนำทาง -->
+  <header class="sticky-top bg-body border-bottom portfolio-navbar">
+    <nav class="navbar navbar-expand-lg" aria-label="Primary navigation">
+      <div class="container">
+        <!-- แก้ไขชื่อย่อหรือชื่อที่แสดงบนแถบเมนูตรงนี้ -->
+        <a class="navbar-brand fw-semibold" href="#home">
+          Mook <span class="brand-dot" aria-hidden="true"></span> Chatchaya
+        </a>
+
+        <div class="d-flex align-items-center gap-2 order-lg-3">
+          <button
+            id="theme-toggle"
+            type="button"
+            class="btn btn-sm btn-outline-secondary theme-toggle-btn"
+            aria-pressed="false"
+          >
+            โหมดมืด
+          </button>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav"
+            aria-controls="mainNav"
+            aria-expanded="false"
+            aria-label="เปิดหรือปิดเมนูนำทาง"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse order-lg-2" id="mainNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 me-lg-3 gap-lg-2">
+            <li class="nav-item">
+              <a class="nav-link" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Activities</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. แนะนำตัว (#home) -->
+    <section id="home" class="hero-section py-5">
+      <div class="container py-lg-5">
+        <div class="row justify-content-center">
+          <div class="col-lg-9">
+            <div class="hero-card p-4 p-md-5 rounded-4 border bg-body">
+              <!-- แก้ไขป้ายสถานะหรือคณะตรงนี้ -->
+              <p class="hero-eyebrow text-uppercase fw-semibold small mb-2">
+                Medical Student Portfolio
+              </p>
+              <!-- แก้ไขชื่อที่แสดงตรงนี้ -->
+              <h1 class="display-5 fw-bold mb-3">
+                Mook, Chatchaya Pramlek
+              </h1>
+              <!-- แก้ไขข้อความแนะนำตัวตรงนี้ -->
+              <p class="lead text-body-secondary mb-4">
+                I was a girl in the village doing all right.
+                Then I became a princess over night.
+                Now I gotta figure out how to do it right.
+                So much to learn and see!
+              </p>
+              <div class="d-flex flex-wrap gap-2">
+                <a href="#about" class="btn btn-accent px-4">เกี่ยวกับฉัน</a>
+                <a href="#contact" class="btn btn-outline-secondary px-4">ติดต่อทางอีเมล</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. การศึกษาและความสนใจ (#about) -->
+    <section id="about" class="py-5 border-top">
+      <div class="container py-lg-3">
+        <div class="row justify-content-center">
+          <div class="col-lg-9">
+            <div class="mb-4">
+              <h2 class="h3 fw-bold mb-2">การศึกษาและความสนใจ</h2>
+              <div class="section-accent-bar" aria-hidden="true"></div>
+            </div>
+
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="card h-100 border rounded-4 minimal-card">
+                  <div class="card-body p-4">
+                    <h3 class="h6 text-uppercase text-body-secondary fw-semibold mb-3">
+                      Education
+                    </h3>
+                    <!-- แก้ไขข้อมูลการศึกษาตรงนี้ -->
+                    <p class="fw-semibold fs-5 mb-2">
+                      Medical Student, Year 2
+                    </p>
+                    <p class="text-body-secondary mb-0">
+                      Ramathibodi Hospital, Mahidol University
+                    </p>
+                    <!-- สามารถเพิ่มช่วงปีการศึกษาหรือรายละเอียดเพิ่มเติมตรงนี้ -->
+                    <p class="small text-body-secondary mt-3 mb-0">
+                      [Placeholder: เพิ่มปีการศึกษาหรือข้อมูลเพิ่มเติมเมื่อพร้อม]
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="card h-100 border rounded-4 minimal-card">
+                  <div class="card-body p-4">
+                    <h3 class="h6 text-uppercase text-body-secondary fw-semibold mb-3">
+                      Interests
+                    </h3>
+                    <!-- แก้ไขรายการความสนใจตรงนี้ -->
+                    <ul class="list-unstyled d-flex flex-wrap gap-2 mb-0">
+                      <li><span class="badge interest-badge">Art</span></li>
+                      <li><span class="badge interest-badge">Medical innovation</span></li>
+                      <li><span class="badge interest-badge">Aerospace</span></li>
+                      <li><span class="badge interest-badge">Entertainment</span></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. กิจกรรมหรือสิ่งที่สนใจเรียนรู้ (#projects) -->
+    <section id="projects" class="py-5 border-top bg-body-tertiary">
+      <div class="container py-lg-3">
+        <div class="row justify-content-center">
+          <div class="col-lg-9">
+            <div class="mb-4">
+              <h2 class="h3 fw-bold mb-2">กิจกรรมและสิ่งที่สนใจเรียนรู้</h2>
+              <div class="section-accent-bar" aria-hidden="true"></div>
+            </div>
+
+            <div class="row g-4">
+              <!-- รายการที่ 1: กิจกรรมและบทบาทจริง -->
+              <div class="col-md-6">
+                <article class="card h-100 border rounded-4 accent-top-card">
+                  <div class="card-body p-4">
+                    <span class="badge interest-badge mb-3">Activity &amp; Role</span>
+                    <!-- แก้ไขชื่อกิจกรรมและบทบาทตรงนี้ -->
+                    <h3 class="h5 fw-semibold mb-2">
+                      IA Activities Coordinator, RAMSC
+                    </h3>
+                    <!-- แก้ไขคำอธิบายกิจกรรมตรงนี้ (ปัจจุบันเป็น placeholder) -->
+                    <p class="text-body-secondary mb-0">
+                      [Placeholder: เพิ่มรายละเอียดหน้าที่ ขอบเขตงาน หรือสิ่งที่ได้เรียนรู้จากบทบาทนี้]
+                    </p>
+                  </div>
+                </article>
+              </div>
+
+              <!-- รายการที่ 2: สิ่งที่สนใจเรียนรู้ -->
+              <div class="col-md-6">
+                <article class="card h-100 border rounded-4 accent-top-card">
+                  <div class="card-body p-4">
+                    <span class="badge interest-badge mb-3">Learning Focus</span>
+                    <!-- แก้ไขหัวข้อสิ่งที่สนใจเรียนรู้ตรงนี้ -->
+                    <h3 class="h5 fw-semibold mb-2">
+                      Graphic Design &amp; Management
+                    </h3>
+                    <!-- แก้ไขคำอธิบายสิ่งที่กำลังศึกษา/สนใจตรงนี้ (ปัจจุบันเป็น placeholder) -->
+                    <p class="text-body-secondary mb-0">
+                      [Placeholder: เพิ่มเป้าหมายการเรียนรู้ ทักษะที่กำลังฝึก หรือแนวทางที่อยากนำไปต่อยอด]
+                    </p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ติดต่อ (#contact) -->
+    <section id="contact" class="py-5 border-top">
+      <div class="container py-lg-3">
+        <div class="row justify-content-center">
+          <div class="col-lg-9">
+            <div class="contact-card p-4 p-md-5 rounded-4 border bg-body text-center">
+              <h2 class="h3 fw-bold mb-2">ติดต่อ</h2>
+              <div class="section-accent-bar mx-auto mb-3" aria-hidden="true"></div>
+              <p class="text-body-secondary mb-4">
+                สำหรับอาจารย์และผู้ร่วมกิจกรรม สามารถติดต่อได้โดยตรงทางอีเมลด้านล่าง
+              </p>
+              <!-- แก้ไขอีเมลติดต่อตรงนี้ทั้งใน href และข้อความ -->
+              <a
+                href="mailto:chatchayapramlek.mook@gmail.com"
+                class="btn btn-accent px-4 py-2 text-break"
+              >
+                chatchayapramlek.mook@gmail.com
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4 border-top text-center text-body-secondary small">
+    <div class="container">
+      <!-- แก้ไขข้อความท้ายเว็บตรงนี้ -->
+      <p class="mb-0">Mook, Chatchaya Pramlek &middot; Portfolio</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3.8 JS Bundle (CDN) -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"
+  ></script>
+  <!-- ไฟล์ JavaScript ของโครงการ (relative path) -->
+  <script src="script.js"></script>
+</body>
+</html>
